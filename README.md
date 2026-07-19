@@ -7,6 +7,7 @@ microservices (auth, catalog, cart, order, payment).
 Part of the CloudCart DevOps final-lab polyrepo. See
 [sports-store-local](https://github.com/IITC-College/sports-store-local) to
 run the full stack together.
+
 ## Branching Strategy
 
 - `main` — protected, always deployable. Direct pushes are disabled; all
